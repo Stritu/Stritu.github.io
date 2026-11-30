@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Álvaro Cordero Martínez — Analista de datos</title>
+<meta name="description" content="Portfolio de Álvaro Cordero Martínez, analista de datos. Aplicaciones en R y Shiny, dashboards en Power BI y visualización de datos públicos.">
+<meta name="theme-color" content="#0f272d">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://stritu.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://stritu.github.io/">
+<meta property="og:title" content="Álvaro Cordero Martínez — Analista de datos">
+<meta property="og:description" content="Aplicaciones en R y Shiny, dashboards en Power BI y visualización de datos públicos.">
+<meta property="og:image" content="https://stritu.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230f272d'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='27' fill='%23edf2f2' text-anchor='middle'%3EAC%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&amp;family=Space+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Álvaro Cordero Martínez",
+  "jobTitle": "Analista de datos",
+  "url": "https://stritu.github.io/",
+  "email": "mailto:alvarocorderom@gmail.com",
+  "sameAs": ["https://github.com/Stritu", "https://osf.io/vnbxk/overview"],
+  "knowsAbout": ["R", "Python", "Power BI", "Shiny", "Estadística", "Visualización de datos"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="brand" href="#inicio" aria-label="Álvaro Cordero, ir al inicio">
+      <span class="brand__mark" aria-hidden="true">AC</span>
+      <span>Álvaro Cordero</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#trabajo">Trabajo</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <p class="hero__kicker">Analista de datos · España</p>
+        <h1 id="hero-title">Datos públicos,<br><em>decisiones visibles.</em></h1>
+        <p class="hero__lede">
+          Construyo aplicaciones y visualizaciones que convierten estadísticas
+          complejas —mortalidad, hábitos, territorio— en algo que se puede leer,
+          entender y usar.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="#trabajo">Ver proyectos</a>
+          <a class="quiet-link" href="mailto:alvarocorderom@gmail.com">Escríbeme</a>
+        </div>
+      </div>
+
+      <aside class="panel" aria-label="Resumen del proyecto de mortalidad">
+        <div class="panel__head">
+          <span>Análisis de defunciones</span>
+          <span>2018—2022</span>
+        </div>
+        <div class="panel__grid" id="province-grid" aria-hidden="true"></div>
+        <dl class="panel__stats">
+          <div><dt>Provincias</dt><dd>52</dd></div>
+          <div><dt>Países</dt><dd>35</dd></div>
+          <div><dt>Causas</dt><dd>13</dd></div>
+        </dl>
+        <p class="panel__note">52 provincias · Fuentes: INE y Eurostat</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="work" id="trabajo" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-title">Trabajo seleccionado</h2>
+        <p>Tres formas de mirar los datos: una aplicación estadística, un dashboard y una web que cuenta una historia.</p>
+      </div>
+
+      <article class="featured">
+        <div>
+          <p class="meta">R · Shiny · Datos públicos</p>
+          <h3>Análisis de defunciones: España y Europa</h3>
+          <p>
+            Aplicación interactiva con 52 provincias, 13 capítulos de causa y cinco
+            años de datos del INE y Eurostat. Incluye mapas provinciales, tasas
+            estandarizadas por edad, exceso de mortalidad, análisis de desigualdad
+            territorial y modelos de efectos fijos.
+          </p>
+          <div class="links">
+            <a href="https://stritu.shinyapps.io/mortalidad-provincias/" target="_blank" rel="noopener">Abrir la aplicación</a>
+            <a href="https://github.com/Stritu/Estudio-de-mortalidad-y-derivados" target="_blank" rel="noopener">Ver el código</a>
+          </div>
+        </div>
+        <dl class="spec">
+          <div><dt>Ámbito</dt><dd>España y 35 países europeos</dd></div>
+          <div><dt>Periodo</dt><dd>2018—2022, con exceso desde 2009</dd></div>
+          <div><dt>Métodos</dt><dd>Tasas ESP-2013, Gini, PCA + k-means, efectos fijos</dd></div>
+          <div><dt>Stack</dt><dd>R, Shiny, leaflet, plotly, data.table</dd></div>
+        </dl>
+      </article>
+
+      <div class="projects">
+        <article class="project">
+          <p class="meta">Power BI · Análisis exploratorio</p>
+          <h3>Visualización de juegos y psicología</h3>
+          <p>
+            Dos pestañas interactivas para explorar la relación entre el tiempo de
+            juego, los hábitos y distintos perfiles de jugador. Filtros y
+            segmentadores para pasar de la foto general al detalle.
+          </p>
+          <div class="links">
+            <a href="https://github.com/Stritu/Visualizacion-de-juegos-y-psicologia" target="_blank" rel="noopener">Ver el proyecto</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <a class="project__thumb" href="https://stritu.github.io/kda/" target="_blank" rel="noopener" aria-label="Abrir la web de K/DA">
+            <img src="assets/kda.png" width="1440" height="900" loading="lazy" alt="Captura de la landing page de K/DA con el título FIRESTARTER">
+          </a>
+          <p class="meta">HTML · CSS · JavaScript</p>
+          <h3>K/DA — FIRESTARTER</h3>
+          <p>
+            Landing page responsive sobre el regreso de K/DA. Acordeón de setlist,
+            marquesina continua y animaciones que se pausan fuera de pantalla, con
+            navegación por teclado y foco visible.
+          </p>
+          <div class="links">
+            <a href="https://stritu.github.io/kda/" target="_blank" rel="noopener">Ver la web</a>
+            <a href="https://github.com/Stritu/kda" target="_blank" rel="noopener">Ver el código</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="skills" id="habilidades" aria-labelledby="skills-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="skills-title">Habilidades</h2>
+        <p>Del dato bruto al informe: limpieza, modelado, estadística y presentación.</p>
+      </div>
+
+      <div class="skill-list">
+        <div class="skill">
+          <h3>Análisis</h3>
+          <p>R, RStudio, Python, SAS, SPSS, MATLAB y MySQL</p>
+        </div>
+        <div class="skill">
+          <h3>Visualización</h3>
+          <p>Shiny, Power BI, ggplot2, plotly, leaflet y DAX</p>
+        </div>
+        <div class="skill">
+          <h3>Herramientas</h3>
+          <p>Git, GitHub, Visual Studio Code, Microsoft Office, Copilot y Gemini</p>
+        </div>
+        <div class="skill">
+          <h3>Idiomas</h3>
+          <p>Español nativo. Inglés B2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre-mi" aria-labelledby="about-title">
+    <div class="wrap about__grid">
+      <div>
+        <h2 id="about-title">Sobre mí</h2>
+        <p class="about__quote">Los datos no hablan solos. Hay que darles forma.</p>
+      </div>
+      <div class="about__text">
+        <p>
+          Soy Álvaro Cordero Martínez, analista de datos. Mi trabajo empieza en el
+          dato bruto y termina en una decisión: limpieza, modelos estadísticos,
+          mapas y dashboards. Me interesan especialmente los datos públicos y la
+          sanidad, donde un buen gráfico puede cambiar la forma en que se mira un
+          problema.
+        </p>
+        <p>
+          He publicado materiales de investigación en
+          <a href="https://osf.io/vnbxk/overview" target="_blank" rel="noopener">OSF</a>
+          y mantengo el código de mis proyectos en
+          <a href="https://github.com/Stritu" target="_blank" rel="noopener">GitHub</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contacto" aria-labelledby="contact-title">
+    <div class="wrap">
+      <h2 id="contact-title">Hablemos de datos</h2>
+      <p class="contact__lede">Si buscas a alguien que sepa convertir datos en decisiones, escríbeme.</p>
+      <a class="email" href="mailto:alvarocorderom@gmail.com">alvarocorderom@gmail.com</a>
+      <div class="contact__links">
+        <a href="https://github.com/Stritu" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://osf.io/vnbxk/overview" target="_blank" rel="noopener">OSF</a>
+        <a href="https://stritu.github.io/kda/" target="_blank" rel="noopener">Web K/DA</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>Álvaro Cordero Martínez · 2026</p>
+    <p>Hecho con HTML, CSS y JavaScript</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
