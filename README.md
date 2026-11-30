@@ -4,6 +4,8 @@ Portfolio personal de **Álvaro Cordero Martínez**, analista de datos.
 
 **Web:** https://stritu.github.io
 
+![Vista general del portfolio](assets/preview.png)
+
 ## Contenido
 
 - Presentación y proyectos destacados: análisis de mortalidad en R/Shiny, dashboard en Power BI y landing page en HTML/CSS/JS.
