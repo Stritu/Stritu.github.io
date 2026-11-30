@@ -4,7 +4,7 @@ Portfolio personal de **Álvaro Cordero Martínez**, analista de datos.
 
 **Web:** https://stritu.github.io
 
-![Vista general del portfolio](assets/preview.png)
+![Vista general del portfolio](assets/preview.jpg)
 
 ## Contenido
 
